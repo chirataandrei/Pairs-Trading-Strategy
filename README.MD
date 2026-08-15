@@ -49,7 +49,7 @@ To predict the trading signals on unseen data, a **Random Forest Classifier** wa
 
 ---
 
-## 🖥️ 5. Interactive Web Interface (`app.py`)
+## 🖥️ 4. Interactive Web Interface (`app.py`)
 To bridge the gap between backend ML engineering and front-end usability, the project includes a live trading dashboard built with **Streamlit**. This interface allows users to input real-time market conditions and receive instant, probability-backed algorithmic decisions.
 
 * **Live Inference Engine:** Users can manually input `Asset A Price`, `Asset B Price`, and `Volume Traded` via a sidebar panel. The `Spread` is calculated dynamically to prevent contradictory inputs.
@@ -59,7 +59,7 @@ To bridge the gap between backend ML engineering and front-end usability, the pr
 
 ---
 
-## 🚀 6. How to Run
+## 🚀 5. How to Run
 1. Run `python main.py` to generate the synthetic market data and output `train_dataset.csv` and `test_dataset.csv`.
 2. Run `python analysis.py` to generate the 4-panel Quant Dashboard and the Class Imbalance plot.
 3. Run `python train.py` to train the model, evaluate unseen data, and view the Classification Report & Confusion Matrix in the console.
